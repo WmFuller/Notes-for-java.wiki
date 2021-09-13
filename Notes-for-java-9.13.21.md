@@ -132,3 +132,24 @@
 * - int value = (int)5.0; <= downcast <= narrowing cast.
 *
 *  [Animal](Generic idea) <= [Dog] <= [Bulldog](Specific)
+
+***
+
+9. Discussing Assignment 2
+* class Actor
+*    private String name;
+*    private String type;
+*    
+*    public Actor(String name, String type) {
+*       this.name = name;
+*       this.type = type;
+*    }
+* }
+*
+* class Hero extends Actor {
+*    
+* }
+*
+* int numActors = input.nextInt();
+* String type = input.next();
+* String name = input.nextLine();
