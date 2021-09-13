@@ -100,3 +100,35 @@
 * Bulldog Is-A Animal
 * Bulldog Is-A Pet 
 * All of this results in many Is-A relationships.
+
+***
+
+6. Rules
+* 1) An interface can extend another interface.
+*    [Class] => extends => [Class]
+*    [interface] => implements => [Class]
+*    [interface] => extends => [interface]
+*    [interface] =/= implements =/= [interface] <= and interface cannot implement another interface 
+*
+* 2) A class can extend one class and implement multiple interfaces
+*    [class] => extends => [class] => implements => [interface]
+*    [class] => extends => [class] => implements multiple => [interfaces]
+
+***
+
+7. Core reasons to use Interfaces
+* To be able to upcast to more than one base type.
+* Interfaces are preferred over abstract classes.
+* - Creates more flexibility.
+* - If possible program to an interface.
+
+***
+
+8. Casting and upcasting
+* Casting 
+* double value = 5; <= integer numeric literal defaults to int.
+* - upcast occurs here, Java does it for you, It widens the value.
+* int value = 5.0; <= numeric literal that defaults to double. Results in error, Java will not convert for you.
+* - int value = (int)5.0; <= downcast <= narrowing cast.
+*
+*  [Animal](Generic idea) <= [Dog] <= [Bulldog](Specific)
