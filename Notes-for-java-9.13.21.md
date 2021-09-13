@@ -144,12 +144,21 @@
 *       this.name = name;
 *       this.type = type;
 *    }
+*    if(type.equals("Hero")) {
+*       Hero aHEro = new Hero(name);
+*       actors[i] = aHero;
+*    }
 * }
 *
 * class Hero extends Actor {
-*    
+*    public Hero(String name) {
+*       this.name = name;
+*       super(); // No default constructor
 * }
 *
 * int numActors = input.nextInt();
 * String type = input.next();
 * String name = input.nextLine();
+* I messed up by having the String for name read and store for type and then the type read the name and store that.
+* .equals method to compare two Strings.
+* == compares two addresses
