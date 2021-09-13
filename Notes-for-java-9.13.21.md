@@ -41,3 +41,56 @@
 * }
 *
 * Everything else is the same, Pet is a superclass and can serve as a datatype.
+
+***
+
+4. Interfaces vs Abstract classes
+* Interfaces
+* - Constructors: None.
+* - Variables: Only constants.
+* - Methods: Abstract only.
+*
+* Abstract classes
+* - Constructors: invoked by subclass.
+* - Variables: can have any type of variable.
+* - Methods: abstract and concrete.
+
+***
+
+5. Example. Abstract class and Interface
+* abstract class Animal { 
+*    private String name; // Still has instance variables
+*    private double weight;
+*
+*    public Animal() { // Still can have constructors
+*        // 1st line of code is a call to super
+*    }
+*
+*    public abstract eat(); // abstract method forces subclasses to provide implementation.
+* }
+*
+* interface Pet {
+*    public abstract void beFriendly();
+*    public abstract void play();
+* }
+*
+* abstract class Canine extends Animal {
+*    // add any canine methods
+* }
+*
+* class Bulldog extends Canine implements Pet {
+*    @override
+*    public void beFriendly() {
+*       System.out.println("Wag tail");
+*    }
+*
+*    @override <= Java creates default constructor since one is not included with 1st line a call to super
+*    public void play() {
+*       // code to play
+*    }
+*
+*    @override
+*    public void eat() {
+*       System.out.println("Bulldog is eating");
+*    }
+* }// Bulldog
