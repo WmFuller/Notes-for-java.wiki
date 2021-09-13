@@ -78,7 +78,7 @@
 *    // add any canine methods
 * }
 *
-* class Bulldog extends Canine implements Pet {
+* class Bulldog extends Canine implements Pet { // Bulldog is the concrete class.
 *    @override
 *    public void beFriendly() {
 *       System.out.println("Wag tail");
@@ -94,3 +94,9 @@
 *       System.out.println("Bulldog is eating");
 *    }
 * }// Bulldog
+*
+* [Object <= Animal <= Canine <= Bulldog]
+* Bulldog Is-A Canine
+* Bulldog Is-A Animal
+* Bulldog Is-A Pet 
+* All of this results in many Is-A relationships.
