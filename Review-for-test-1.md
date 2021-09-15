@@ -22,5 +22,5 @@
 * => Overriding methods
 *
 * => Polymorphism
-*
-* => 
+****
+2. Go to the exam 1 review page in canvas for the full list of things that you need to study.
