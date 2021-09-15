@@ -76,4 +76,17 @@
 * => Original and clone are 100% disjoint.
 * => Data field: Same as shallow
 * => Object reference: Complete copy is made
-*  
+***
+9. Iterator interface
+* Will cover in a few lectures.
+***
+10. Class design Guidelines
+* Cohesion
+* => Class that represents a single entity.
+* Encapsulation
+* => Hiding data to increase the maintainability of code. [important]
+* Inheritance vs Aggregation
+* => Create proper relationships
+*    => Is-A relationship: inheritance
+*    => Has-A relationship: Aggregation (car Has-A engine) <= Assignment 4
+* Abstract classes(Strong Is-A relationship) vs Interfaces(Weaker Is-A, also called a role)
