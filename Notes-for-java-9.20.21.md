@@ -102,8 +102,49 @@
 >
 > private ArryaList<T> list2 = new ArrayList<>();
 >
-> public void someMethod(E value1, T value2) {
+> public void someMethod(E value1, T value2) {// Two parameters, when class is instantiated whatever E is, list1 will store that, same for T.
 >
 > list1.add(value1);// can do this since the dat types match
 >
 > list2.add(value2);
+>
+> }
+***
+9. Generic methods
+* Place the generic type before the return type.
+* Method in say assignment #5
+> public static <E> void printList(E[] list) {// <E> defines method to be generic, void is return type, E[] is a generic list.
+>
+> E is indicating that this method accepts a generic type. If E is left off then E[] cannot be resolved. The compiler will think E is a data type.
+>
+> }
+*
+> public static <E, T> void printList(E value1, E value2, T value3) {
+>
+> <E, T> says this method accepts multiple generic types specifically E and T
+>
+> }
+***
+10. Unbounded generic <E>
+> public static <E> void printList(E[] list){
+>
+> }
+*
+> public static <E extends object> void printList(E[] list) {// unbounded generic 
+>
+> }
+***
+11. Bounded generic
+> public static <E extends Animal> void printList(E[] list) {
+>
+> }
+* Means:
+* E is a subclass of Animal, E is restricted.
+* E[] must be invoked with an array of Animals
+* Note:
+* The extends keyword when applied to parameter types means extends or implements.
+*
+> public static <E extends Comparable<E>> void printList(E[] list) {
+>
+> }
+* Says that we must send in an array whose elements are comparable, (E is restricted to objects that implement comparable)
