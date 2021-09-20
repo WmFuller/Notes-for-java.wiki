@@ -16,4 +16,16 @@
 * Instance variables are visible to all classes.
 ***
 4. Encapsulation
-*
+* Encapsulation is used to hide variables within methods.
+* Setters and Getters are used to to get the value of the each variable.
+* Private variables are used in the class to prevent direct modification of the values.
+* Getters and Setters are used to modify and see each the values of the variables.
+***
+5. Object Reference Variables
+* When a new object is created, i.e. Dog myDog = new Dog();, myDog is a reference variable that is used to call to that specific Dog object.
+***
+6. Inheritance
+* Superclasses and subclasses.
+* A superclass is used as a template for multiple types of objects that share several characteristics but are all different.
+* i.e. class Dog that contains base characteristics of all dogs such as size, color, and name. 
+* Subclasses use the extends keyword to get characteristics from the superclass, but each subclass has its own name and size and color that it uses the @Override keyword to override the base name in the superclass.
