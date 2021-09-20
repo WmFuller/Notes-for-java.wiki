@@ -53,4 +53,19 @@
 >
 >    numbers.add(20);
 >
->   System.out.println(numbers.size());
+>    System.out.println(numbers.size());// Displays: 3
+>
+>    System.out.println(numbers);// Displays: [10, 20]
+>
+>    nmbers.remove(1);
+>
+>    Sysytem.out.println(numbers);// displays: [10]
+***
+7. ArrayList with objects
+> ArrayList<Animal> zoo = new ArrayList<>();
+>
+> Hippo myHippo = new Hippo();
+>
+> zoo.add(myHippo);
+>
+> zoo.add(new hippo());// can do this, creates the new object and automatically puts it into the ArrayList
