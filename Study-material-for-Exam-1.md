@@ -30,3 +30,6 @@
 * i.e. class Dog that contains base characteristics of all dogs such as size, color, and name. 
 * Subclasses use the extends keyword to get characteristics from the superclass, but each subclass has its own name and size and color that it uses the @Override keyword to override the base name in the superclass.
 * The super keyword is used to directly call to the parent (superclass), this is because when a instance of the subclass is created an instance of the superclass is also created, and the super keyword is used to give data to the superclass from the subclass.
+***
+7. Overriding methods 
+* 
