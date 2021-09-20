@@ -21,8 +21,10 @@
 *
 > public class ArrayList<E>// Replace E with concrete type when instantiated the arraylist.
 > {
+>
 >    //Arraylist methods
 >    //add, size, get; are defined in terms of E
+>
 > }
 *
 * E is a place holder for the type of elements in the ArrayList.
