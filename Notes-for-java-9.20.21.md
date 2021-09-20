@@ -69,3 +69,41 @@
 > zoo.add(myHippo);
 >
 > zoo.add(new hippo());// can do this, creates the new object and automatically puts it into the ArrayList
+* Hippo Is-A Animal
+* Can still do something like this
+> for(int i = 0; i < zoo.size; i++) {// .length is an attribute for regular array, and .length is a method on strings.
+* 
+* What is:
+* zoo => ArrayList [Animal reference (address)]
+* zoo.get(i) => Animal address to a specific animal on the heap (hippo, lion, ...)
+* zoo.get(i).getName(); => String, zoo.get(i) is the animal itself, .getName is a method that returns a String, dynamic binging will occur when this method is called.
+* zoo.get(i).getName(); can be renamed as
+* Animal aAnimal = zoo.get(i);
+* String aName = aAnimal.getName();
+***
+8. Defining Generic Classes, Interfaces, and Methods
+* Can define my own generic classes, interfaces, and methods.
+* Must place the generic type after class name or interface name.
+* Doing classes first:
+> public class ArrayList<E>
+>
+> public clas GenericStack<E> {// <E> states that it is generic
+>
+> }
+* A class can have multiple parameter types
+> public class GenericStack<E1,E2,E3> {
+>
+> }
+*
+* Example
+> class GenericExample<E,T> {
+>
+> private ArrayList<E> list1 = new ArrayList<>();// cannot define an ArrayList with multiple types
+>
+> private ArryaList<T> list2 = new ArrayList<>();
+>
+> public void someMethod(E value1, T value2) {
+>
+> list1.add(value1);// can do this since the dat types match
+>
+> list2.add(value2);
