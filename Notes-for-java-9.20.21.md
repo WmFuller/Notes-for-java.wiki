@@ -23,8 +23,34 @@
 > {
 >
 >    //Arraylist methods
+>
 >    //add, size, get; are defined in terms of E
 >
 > }
 *
 * E is a place holder for the type of elements in the ArrayList.
+* Comparable interface is a generic interface.
+* Can compare objects of any type.
+***
+5. Note
+* It is customary to use short uppercase letters for type parameters.
+* E => element type in a collection.
+* T => general type.
+*
+* To use a generic class, you must instantiate parameter type.
+> ArrayList<Dog> myDogs = new ArrayList<>();
+* <Dog> indicating to replace E with Dog.
+***
+6. ArrayList
+* Like an array => can be indexed, etc...
+* Unlike an array => do not need to specify the size.
+* Is a generic class.
+> ArrayList<int> numbers = new ArrayList<>();// cannot use int
+>
+> ArrayList<Integer> numbers = new ArrayList<>(); // Must use the key word integer
+>
+>    numbers.add(10);
+>
+>    numbers.add(20);
+>
+>   System.out.println(numbers.size());
