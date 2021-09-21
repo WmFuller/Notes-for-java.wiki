@@ -32,4 +32,8 @@
 * The super keyword is used to directly call to the parent (superclass), this is because when a instance of the subclass is created an instance of the superclass is also created, and the super keyword is used to give data to the superclass from the subclass.
 ***
 7. Overriding methods 
-* 
+* Uses the keyword @Override.
+* Is used in inheritance where the superclass has a set characteristic of an object that a subclass must then override with it's own.
+* Ex => In assignment 2 we had the actor class which had a baseline motto, and then each of the different types of actors had to override that baseline motto with their own motto.
+***
+8.
