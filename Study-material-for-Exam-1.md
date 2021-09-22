@@ -48,4 +48,19 @@
 ***
 11. Abstract Classes
 * Abstract classes are used as a superclass that cannot create any specific instances.
-* 
+* When the superclass is so abstract that it is not directly describing anything the class should be made abstract.
+***
+12. Abstract methods
+* HAve no internal code, subclasses must override for it to be of any use.
+* public abstract eat(); <= that's all the abstract method is, allows the subclass to do all the work.
+***
+13. Interfaces
+* Acts similar to abstract classes, but only contains abstract methods.
+* Have no constructors
+* Has only constants
+* Subclass overrides the methods within the implemented interface.
+***
+14. ArrayList
+* Acts similar to an array, but has no size constraints 
+* only stores objects
+* .size, .get, .remove, .add are used to read size, contents, remove an object, and add an object 
