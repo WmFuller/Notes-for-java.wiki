@@ -36,4 +36,16 @@
 * Is used in inheritance where the superclass has a set characteristic of an object that a subclass must then override with it's own.
 * Ex => In assignment 2 we had the actor class which had a baseline motto, and then each of the different types of actors had to override that baseline motto with their own motto.
 ***
-8.
+8. Polymorphism
+* Polymorphism refers to the ability in java to refer to any child object of a superclass.
+* When you use the superclass to refer to the subclass.
+***
+9. Dynamic Binding
+* Dynamic binding refers to when overriding is occurring between superclasses and subclasses.
+***
+10. Arrays
+*
+***
+11. Abstract Classes
+* Abstract classes are used as a superclass that cannot create any specific instances.
+* 
