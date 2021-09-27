@@ -28,3 +28,33 @@
 4. List interface methods
 * Contains all the methods from the collection interface. ex. add, remove, addAll, removeAll, contains, isEmpty, containsAll, etc.
 * Adds additional list specific methods.
+* => Position oriented methods.
+*     => new iterator(forward and backwards).
+***
+5. Collection static method 
+* Static method
+* => Method that is referenced without an instance of the class.
+* => Contains the word static.
+* Collections contain static methods for many common operations.
+* => Sort => Assignment 4
+* => binarySearch
+* => reverse
+***
+6. Collection Static Method Examples
+* Sort method
+* Example 1: Strings in an array
+> String[] animalNames = {"Balbo", "Flash", "Sid", "Brutus"};
+>
+> for(String name: animalNames) {
+>
+> System.out.println(name);
+>
+> }
+>
+> Arrays.sort(animalNames);
+>
+> for(String name: animalNames) {
+>
+> system.out.println(name);
+>
+> }
