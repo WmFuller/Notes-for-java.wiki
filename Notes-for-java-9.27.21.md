@@ -43,7 +43,7 @@
 6. Collection Static Method Examples
 * Sort method
 * Example 1: Strings in an array
-> String[] animalNames = {"Balbo", "Flash", "Sid", "Brutus"};
+> String[] animalNames = {"Baloo", "Flash", "Sid", "Brutus"}; <= Strings implement comparable
 >
 > for(String name: animalNames) {
 >
@@ -51,10 +51,73 @@
 >
 > }
 >
-> Arrays.sort(animalNames);
+> Arrays.sort(animalNames); <= uses compareTo on String class.
 >
 > for(String name: animalNames) {
 >
 > system.out.println(name);
+>
+> }
+>
+> Displays: [Baloo, Flash, Sid, Brutus] => 1st for loop
+>
+> Displays: [Baloo, Brutus, Flash, Sid] => 2nd for loop
+*
+*
+* Example 2: String in an ArrayList
+> ArrayList<String> courseList =  new ArrayList<>();
+>
+> courseList.add("Physics");
+>
+> courseList.add("Math");
+>
+> courseList.add("English");
+>
+> courseList.add("ComputerScience");
+>
+> System.out.println("Before sort " + courseList);
+>
+> Collections.sort(courseList);
+>
+> System.out.println("After sort " + courseList);
+>
+> Displays: [Physics, Math, English, ComputerScience] => before sort
+>
+> Displays: [ComputerScience, English, Math, Physics] => after sort
+*
+*
+* Example 3: ArrayList of animal objects
+> ArrayList<Animal> zooAnimals = new ArrayList<>();
+>
+> zooAnimals.add(new Hippo());
+>
+> zooAnimals.add(new Tiger());
+>
+> zooAnimals.add(new Lion());
+>
+> Collections.sort(zooAnimals); => [Error, because Animal does not implement comparable, does not know how to compare 2 animals since no compareTo]
+>
+>
+> public class Animal implements Comparable <Animal> {
+> 
+> public int compareTo(Animal otherAnimal) {
+>
+> private double weight;
+>
+> if (this.weight < otherAnimal.weight) {
+>
+> return -1;
+>
+> }
+>
+> else if (this.weight > otherAnimal.weight) { 
+>
+> return 1;
+>
+> }
+>
+> else {
+>
+> return 0;
 >
 > }
