@@ -97,7 +97,6 @@
 >
 > Collections.sort(zooAnimals); => [Error, because Animal does not implement comparable, does not know how to compare 2 animals since no compareTo]
 >
->
 > public class Animal implements Comparable <Animal> {
 > 
 > public int compareTo(Animal otherAnimal) {
@@ -121,3 +120,19 @@
 > return 0;
 >
 > }
+***
+7.
+> String str1 = "Hello";
+>
+> String str2 = "Goodbye";
+>
+> str1.compareTo(str2);
+***
+8. For assignment 4
+* We move the sortingYard array from main into the Railroad class where it is hidden.
+* Must be defined as private => proper encapsulation.
+* Railroad must provide methods to access sortingYard.
+* printTrainReport:
+* => Move trains in sortingYard into an arrayList.
+* => Sort the ArrayList of trains. Sending to collections.sort which uses compareTo on Train class.
+* => 
