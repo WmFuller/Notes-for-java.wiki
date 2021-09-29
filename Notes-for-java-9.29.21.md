@@ -40,5 +40,24 @@
 * Conceptually: Like plates in a buffet, top one is first to be removed (Last in, First out).
 * Operations: push, pop, peek, empty(isEmpty).
 ***
-7. JCF stack
-> 
+7.
+* how to get size a stack
+> simpleStack.size();
+* Do not use that inside a for loop because when you pop something off the stack the size of the stack gets smaller.
+* Use a while loop.
+> While(simpleStack.empty != true) { <= My guess as to how to do it.
+***
+8. Assignment 5
+* Part 1: Use stack class in JCF
+* => Please only use push, pop, peek, empty, size;
+* Part 2: Creation of a generic stack.
+* => You will use an ArrayList to store data.
+* => You will write the methods push, pop, peek, isEmpty, size.
+* In main class
+* => Place generic methods
+* => sort
+* => displayNumberOfOccurances
+* => printStack
+* Two files
+* => Integers
+* => Strings
