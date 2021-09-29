@@ -45,7 +45,7 @@
 > simpleStack.size();
 * Do not use that inside a for loop because when you pop something off the stack the size of the stack gets smaller.
 * Use a while loop.
-> While(simpleStack.empty != true) { <= My guess as to how to do it.
+> While(!simpleStack.empty) { <= If something returns true or false exclamation point before call will work until.
 ***
 8. Assignment 5
 * Part 1: Use stack class in JCF
@@ -61,3 +61,61 @@
 * Two files
 * => Integers
 * => Strings
+***
+9. Problem: Move values in an array and place on a stack.
+> public static void main(){
+>
+> // create an integer stack, using a class not JCF
+>
+> stackOfIntegers myStack = new stackOfIntegers();
+> // Move these values onto stack
+>
+> int[] values = {2, 4, 6, 8, 10};
+> 
+> for(int i = 0; i < values.length; i++) {
+>
+> myStack.push(values[i]);
+>
+> }
+>
+>
+> while(!myStack.isEmpty()) { 
+>
+> System.out.println(myStack.pop);
+>
+>
+>
+> class stackOfIntegers {
+>
+> private ArrayList<Integer> list;
+>
+> public stackOfIntegers {
+>
+> list = new ArrayList<>();
+>
+> }
+>
+> public int getSize() {
+>
+> return list.size();
+>
+> }
+>
+> public Integer pop() {
+>
+> return list.remove(getSize()-1);
+>
+> }
+>
+> public void push(Integer value) {
+>
+> list.add(Value);
+>
+> }
+>
+>
+> public boolean isEmpty() {
+>
+> return list.isEmpty();
+>
+> }
