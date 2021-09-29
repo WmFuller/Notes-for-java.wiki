@@ -22,3 +22,23 @@
 * Java 2 was when the collections were added.
 * => Vector and stack were redesigned to fit into collections.
 * => Needed to support backwards compatibility.
+* Vector
+* => After Java 2, is the same as an ArrayList, except for synchronized accessing and modifying methods, only used in multithread programming.
+* => If you don't need synchronized methods use the ArrayList.
+* => Used with more than one thread.
+***
+5. Stacks
+* Extends vector and this causes a few issues if not used properly.
+* Insertions and deletions must be made only on the top of the stack. // important
+* Stack operations (JCF)
+* => push: add a new element to top of stack.
+* => pop: Remove element on top of stack.
+* => peek: examining element on top of stack without removing.
+* => empty (isEmpty now): returns true if stack is empty. 
+***
+6. What is a stack
+* Conceptually: Like plates in a buffet, top one is first to be removed (Last in, First out).
+* Operations: push, pop, peek, empty(isEmpty).
+***
+7. JCF stack
+> 
