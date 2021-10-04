@@ -11,3 +11,8 @@
 * remove
 * => removes the element at the front of queue (in priority queue, removes element with the highest priority)
 * => throws an exception if attempt to remove from empty queue.
+***
+3. pQueue priority
+* priorityQueue <Integer implements Comparable> pQueue = new PriorityQueue<>();
+* With numbers the highest priority is the smallest value.
+* 
