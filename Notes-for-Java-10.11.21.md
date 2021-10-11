@@ -16,6 +16,11 @@
 > public static void selectionSort(int[] array) {
 >
 > for( int i = 0; i < array.length-1; i++) {
+***
+4. Bubble sort 
+* Also called a sinking sort.
+* For each pass, the largest value is moved into its final position.
+* makes several passes.
 >
 > int smallest = array[i];
 >
